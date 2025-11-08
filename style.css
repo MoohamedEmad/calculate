@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    
+}
+body{
+    background-color: #102939dd;
+}
+.calcult{
+    width: 380px;
+    height: 380px;
+    margin: auto;
+    
+    background-color: #123e3d;
+    margin-top: 150px;
+    border-radius: 20px;
+    box-shadow: 1px 5px 10px #125351 ;
+}
+.calculatcontent{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(4,87px,);
+    gap: 5px;
+    margin: 0 5px;
+    align-items: center;
+
+    
+}
+input{
+    grid-column: span 4;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+
+}
+.C{
+    grid-column: span 4;
+}
+.zero{
+    grid-column: span 3 ;
+}
+.equal{
+    grid-column: span 4;
+    padding: 10px;
+}
+button{
+   font-size: 28px;
+   border-radius: 5px;
+}
+
+/**/
+.dolist{
+    margin-top: 200px;
+    height: 100vh;
+    width: 100%;
+    background-color: bisque;
+    text-align: center;
+
+}
+.List{display: block;}
+.dolist input{
+width: 350px;
+height: 60px;
+border: none;
+margin-top: 20px;
+}
+.dolist button{
+    height: 56px;
+    width: 120px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+
+.done{
+    text-decoration: line-through;
+    color: #125351;
+}
